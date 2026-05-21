@@ -1,0 +1,45 @@
+# Build output
+build/
+
+# IDE
+.vs/
+.vscode/
+*.suo
+*.user
+*.sdf
+*.opensdf
+
+# Compiled files
+*.exe
+*.dll
+*.obj
+*.o
+*.lo
+*.la
+*.a
+*.lib
+*.exp
+*.pdb
+*.idb
+*.ilk
+*.iobj
+*.ipdb
+*.tlog
+*.lastbuildstate
+*.manifest
+*.res
+*.aps
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+
+# OS
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Logs
+*.log
